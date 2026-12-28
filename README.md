@@ -23,3 +23,11 @@ Files are read in the browser and are not uploaded or saved by this tool. Close 
 ## License
 
 MIT. See LICENSE.
+
+
+## Full CSV report
+After loading snapshots and choosing a key, select Download full report CSV. The report includes every added or removed row as one record per column, each changed shared cell, and added or removed columns. Unchanged rows are omitted. Status, Key, Column, Older and Newer identify each record. The export is not limited to the 100 detail rows shown on screen.
+
+The UTF-8 CSV is generated locally and saved by your browser. It can contain input data; handle the downloaded file accordingly. Formula-like cells, including those starting with =, +, - or @ after whitespace or with a leading tab or newline, receive an apostrophe prefix. This changes exported values and is a mitigation, not a guarantee of safe spreadsheet import.
+
+Run export checks exercises schema changes, row changes, CSV quoting and the formula prefix with synthetic data.
