@@ -14,7 +14,8 @@
   <section aria-labelledby="input-title"><h2 id="input-title">1. Choose snapshots</h2>
   <div class="grid"><label>Older CSV <input id="oldFile" type="file" accept=".csv,text/csv"></label><label>Newer CSV <input id="newFile" type="file" accept=".csv,text/csv"></label></div>
   <button id="load">Load files</button><button id="sample">Try an example</button>
-  <p class="muted">UTF-8, comma-separated, with a unique header row. Maximum 5 MB per file. Nothing is saved by this tool.</p>
+  UTF-8, comma-separated, with a unique header row. Maximum 5 MB per file. Snapshots stay in this browser; the optional report is saved to your device.
+    Reports include input data. Formula-like values receive an apostrophe prefix; this is not a guarantee of safe spreadsheet import.
   <p id="status" role="status" aria-live="polite">Choose both files, or try the example.</p></section>
   <section><h2>2. Compare</h2><label>Stable key column <select id="key" disabled></select></label><button id="compare" disabled>Compare snapshots</button><p class="muted">Keys and values are compared exactly, including case and whitespace. Missing or duplicate keys stop the comparison.</p></section>
   <section id="results" hidden aria-live="polite"></section>
